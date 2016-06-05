@@ -1,3 +1,3 @@
 > To add
 
-[&larr; Querying Database](https://github.com/znck/repository/wiki/Querying-Database) | [Creating Criteria &rarr;](https://github.com/znck/repository/wiki/Creating-Criteria)
+[&larr; Creating Repositories](https://github.com/znck/repository/wiki/Creating-Repositories) | [Creating Criteria &rarr;](https://github.com/znck/repository/wiki/Creating-Criteria)
