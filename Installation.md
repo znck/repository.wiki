@@ -29,4 +29,7 @@ Optionally you could register `RepositoryServiceProvider`. Open `config/app.php`
 
 ## Lumen
 
-No requirements.
+No requirements.  
+  
+  
+[Configuration &rarr;](https://github.com/znck/repository/wiki/Configuration)
