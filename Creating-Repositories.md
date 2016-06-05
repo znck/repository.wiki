@@ -46,6 +46,73 @@ artisan make:repository UserRepository
 
 Both would create file `app/Repositories/UserRepository.php`
 
+```php
+<?php namespace App\Repositories;
+
+use App\User;
+use Znck\Repositories\Repository as Repository;
+use Znck\Repositories\Exceptions\UnimplementedException;
+
+/**
+ * @method User find(string $id)
+ */
+class UserRepository extends Repository
+{
+    /**
+     * Class name of the Eloquent model.
+     *
+     * @return string
+     */
+    protected $model = User::class; 
+
+    /**
+     * Booting repository.
+     *
+     * @return void
+     */
+    protected function boot () {
+        // Boot up - Add a criteria or something else.
+    }
+
+    /**
+     * Create resource with given attributes.
+     *
+     * @param array $attributes
+     *
+     * @return User
+     */
+    public function create(array $attributes)
+    {
+        throw new UnimplementedException("Implement create method.");
+    }
+
+    /**
+     * Delete resource.
+     *
+     * @param string|int|User $id
+     *
+     * @return bool
+     */
+    public function delete($id)
+    {
+        throw new UnimplementedException("Implement delete method.");
+    }
+
+    /**
+     * Update resource with given attributes.
+     *
+     * @param array $attributes
+     * @param string|int|User $id
+     *
+     * @return User
+     */
+    public function update(array $attributes, $id)
+    {
+        throw new UnimplementedException("Implement update method.");
+    }
+}
+```
+
 - To create repository for `App\Models\User`
 ```
 artisan make:repository Models/User
