@@ -28,7 +28,4 @@ Create a file `config/repository.php` with following content.
 ];
 ```
 
-  
-  
-
 [&larr; Installation](https://github.com/znck/repository/wiki/Installation) | [Creating Repositories &rarr;](https://github.com/znck/repository/wiki/Creating-Repositories)
