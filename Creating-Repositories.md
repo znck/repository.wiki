@@ -1,6 +1,6 @@
 A repository should be created by subclassing `Znck\Repositories\Repository`. 
 
-### Creating a basic repository for users model:
+### Creating a repository:
 Assuming the users model be `App\User`, create a file `app/Repositories/UserRepository.php` with following contents.
 
 ```php
@@ -31,7 +31,8 @@ Creating this enables all querying functions but `create`, `update` and `delete`
     }
 ```
 
-But this could be even simpler with `artisan`. This requires `Znck\Repositories\RepositoryServiceProvider` should be registered.
+### Creating a repository with `artisan`:
+The repository creation could be even simpler with `artisan`. This requires `Znck\Repositories\RepositoryServiceProvider` should be registered.
 
 - To create repository for `App\User`:
 ```
@@ -58,7 +59,7 @@ artisan make:repository Models/UserRepository
 Both would create file `app/Repositories/Models/UserRepository.php`.
 
 
-> **Note:** If model class does not exists, then repository would add a `FIXME:` comment with detected model class.
+> **Note:** If the model class does not exist, then repository would have `FIXME:` comment with detected model class.
 
 
 [&larr; Configuration](https://github.com/znck/repository/wiki/Configuration) | [Querying Database &rarr;](https://github.com/znck/repository/wiki/Querying-Database)
